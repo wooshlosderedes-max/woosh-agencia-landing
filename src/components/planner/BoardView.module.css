@@ -1,0 +1,26 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.status {
+  font-size: 12px;
+  font-weight: 700;
+  color: #666;
+}
+
+.canvas {
+  height: calc(100vh - 260px);
+  min-height: 480px;
+  border: var(--pill-border);
+  border-radius: var(--r-md);
+  overflow: hidden;
+  background: var(--cream);
+}

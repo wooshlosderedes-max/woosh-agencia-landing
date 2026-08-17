@@ -1,0 +1,52 @@
+.input,
+.select,
+.textarea {
+  width: 100%;
+  border: 1px solid rgba(17, 17, 17, 0.18);
+  border-radius: var(--r-sm);
+  padding: 6px 8px;
+  font-family: var(--font-body);
+  font-size: 13px;
+  font-weight: 600;
+  background: var(--warm-white);
+  color: var(--ink);
+}
+
+.textarea {
+  resize: vertical;
+}
+
+.input:focus-visible,
+.select:focus-visible,
+.textarea:focus-visible {
+  outline: 2px solid var(--blue);
+}
+
+.checkbox {
+  width: 18px;
+  height: 18px;
+}
+
+.multiSelect {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.chipRemove {
+  border: none;
+  background: transparent;
+  margin-left: 4px;
+  cursor: pointer;
+  font-weight: 800;
+}
+
+.addSelect {
+  border: var(--pill-border);
+  border-radius: var(--pill-radius);
+  padding: 3px 8px;
+  font-size: 12px;
+  font-weight: 700;
+  background: var(--warm-white);
+}

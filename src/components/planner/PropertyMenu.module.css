@@ -1,0 +1,112 @@
+.wrapper {
+  position: relative;
+  display: inline-flex;
+}
+
+.trigger {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  padding: 2px 4px;
+  border-radius: var(--r-sm);
+  font-size: 14px;
+  line-height: 1;
+  color: #666;
+  opacity: 0;
+  transition: opacity 120ms ease;
+}
+
+.trigger:hover {
+  background: rgba(17, 17, 17, 0.08);
+}
+
+.triggerVisible {
+  opacity: 1;
+}
+
+@media (max-width: 768px) {
+  .trigger {
+    opacity: 1;
+  }
+}
+
+.menu {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  z-index: 30;
+  min-width: 200px;
+  background: var(--warm-white);
+  border: 2px solid var(--ink);
+  border-radius: var(--r-sm);
+  box-shadow: var(--sh-sm);
+  padding: 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.menuItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 10px;
+  border: none;
+  background: transparent;
+  text-align: left;
+  font-size: 13px;
+  font-weight: 600;
+  border-radius: var(--r-sm);
+  cursor: pointer;
+}
+
+.menuItem:hover {
+  background: var(--cream);
+}
+
+.menuItemDanger {
+  color: var(--orange);
+}
+
+.renameInput {
+  border: 1px solid rgba(17, 17, 17, 0.18);
+  border-radius: var(--r-sm);
+  padding: 8px 10px;
+  font-size: 13px;
+  margin: 4px;
+}
+
+.optionsEditor {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 4px;
+  max-width: 260px;
+}
+
+.optionRow {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.optionInput {
+  flex: 1;
+  border: 1px solid rgba(17, 17, 17, 0.18);
+  border-radius: var(--r-sm);
+  padding: 6px 8px;
+  font-size: 12px;
+}
+
+.optionSelect {
+  border: 1px solid rgba(17, 17, 17, 0.18);
+  border-radius: var(--r-sm);
+  padding: 6px;
+  font-size: 12px;
+}
+
+.backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+}

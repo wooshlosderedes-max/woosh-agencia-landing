@@ -1,0 +1,53 @@
+.page {
+  min-height: calc(100vh - 200px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card {
+  width: 100%;
+  max-width: 400px;
+}
+
+.copy {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-weight: 700;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+.input {
+  border: 2px solid var(--ink);
+  border-radius: var(--r-sm);
+  padding: 10px 12px;
+  font-family: var(--font-body);
+  font-size: 15px;
+  font-weight: 500;
+  background: var(--cream);
+}
+
+.input:focus-visible {
+  outline: 3px solid var(--blue);
+}
+
+.error {
+  color: var(--orange);
+  font-size: 13px;
+  font-weight: 700;
+}

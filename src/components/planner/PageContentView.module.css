@@ -1,0 +1,44 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  max-width: 840px;
+  margin: 0 auto;
+}
+
+.heading {
+  font-size: 28px;
+}
+
+.headRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.children {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.childLink {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  border: var(--pill-border);
+  border-radius: var(--r-sm);
+  background: var(--warm-white);
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.childLink:hover {
+  box-shadow: var(--pill-shadow);
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+}

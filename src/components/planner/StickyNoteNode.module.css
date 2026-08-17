@@ -1,0 +1,55 @@
+.note {
+  position: relative;
+  width: 200px;
+  min-height: 140px;
+  border: var(--pill-border);
+  border-radius: var(--r-md);
+  box-shadow: var(--pill-shadow);
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+}
+
+.handle {
+  width: 10px;
+  height: 10px;
+  background: var(--ink);
+  border: 2px solid var(--warm-white);
+}
+
+.textarea {
+  flex: 1;
+  resize: none;
+  border: none;
+  background: transparent;
+  font-family: var(--font-body);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink);
+  outline: none;
+}
+
+.tools {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding-top: 8px;
+}
+
+.swatch {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  border: 1.5px solid var(--ink);
+  cursor: pointer;
+  padding: 0;
+}
+
+.deleteBtn {
+  margin-left: auto;
+  border: none;
+  background: transparent;
+  font-weight: 800;
+  cursor: pointer;
+  color: var(--orange);
+}

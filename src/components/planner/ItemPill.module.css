@@ -1,0 +1,38 @@
+.pill {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background: var(--warm-white);
+  border: var(--pill-border);
+  border-radius: var(--r-md);
+  box-shadow: var(--pill-shadow);
+  padding: 14px 16px;
+  cursor: pointer;
+  transition: box-shadow 150ms ease, transform 150ms ease;
+}
+
+.pill:hover {
+  box-shadow: var(--pill-shadow-hover);
+  transform: translateY(-1px);
+}
+
+.title {
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 1.35;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #666;
+}
