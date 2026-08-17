@@ -1,0 +1,65 @@
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: 3px solid var(--ink);
+  border-radius: var(--r-md);
+  font-family: var(--font-body);
+  font-weight: 800;
+  cursor: pointer;
+  transition: transform 150ms ease, box-shadow 150ms ease;
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* --- primary: mismo comportamiento que .cta de la landing --- */
+.primary {
+  background: var(--yellow);
+  padding: 14px 24px;
+  font-size: 15px;
+  letter-spacing: 0.5px;
+  box-shadow: var(--sh-md);
+}
+
+.primary:hover:not(:disabled) {
+  transform: translate(-3px, -3px);
+  box-shadow: 9px 9px 0 var(--ink);
+}
+
+.primary:active:not(:disabled) {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0 var(--ink);
+}
+
+/* --- small: mismo comportamiento que .navCta --- */
+.small {
+  background: var(--yellow);
+  border-width: 2px;
+  padding: 8px 16px;
+  font-size: 13px;
+  box-shadow: var(--sh-sm);
+}
+
+.small:hover:not(:disabled) {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0 var(--ink);
+}
+
+.small:active:not(:disabled) {
+  transform: translate(1px, 1px);
+  box-shadow: 2px 2px 0 var(--ink);
+}
+
+/* --- ghost: mismo comportamiento que .ctaGhost --- */
+.ghost {
+  background: transparent;
+  border: none;
+  border-bottom: 3px solid var(--ink);
+  border-radius: 0;
+  padding: 0 0 3px;
+  font-size: 14px;
+}

@@ -1,0 +1,28 @@
+.breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #666;
+}
+
+.segment {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.sep {
+  color: #aaa;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
+.current {
+  color: var(--ink);
+  font-weight: 800;
+}

@@ -1,0 +1,79 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.heading {
+  font-size: 26px;
+}
+
+.headRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 16px;
+}
+
+.link {
+  font-weight: 700;
+  font-size: 13px;
+}
+
+.children {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 10px;
+}
+
+.childLink {
+  padding: 6px 10px;
+  border: var(--pill-border);
+  border-radius: var(--pill-radius);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.sectionTitle {
+  font-size: 13px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  color: #555;
+}
+
+.pageList {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.pageLink {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  border: var(--pill-border);
+  border-radius: var(--r-sm);
+  background: var(--warm-white);
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.pageLink:hover {
+  box-shadow: var(--pill-shadow);
+}

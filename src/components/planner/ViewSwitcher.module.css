@@ -1,0 +1,27 @@
+.switcher {
+  display: inline-flex;
+  border: 3px solid var(--ink);
+  border-radius: var(--r-md);
+  overflow: hidden;
+  box-shadow: var(--sh-sm);
+}
+
+.tab {
+  padding: 10px 18px;
+  font-weight: 800;
+  font-size: 13px;
+  letter-spacing: 0.3px;
+  text-transform: uppercase;
+  background: var(--warm-white);
+  border: none;
+  border-right: 3px solid var(--ink);
+  cursor: pointer;
+}
+
+.tab:last-child {
+  border-right: none;
+}
+
+.active {
+  background: var(--yellow);
+}

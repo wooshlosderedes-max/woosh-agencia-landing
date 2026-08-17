@@ -1,0 +1,17 @@
+.control {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #555;
+}
+
+.select {
+  border: 1px solid rgba(17, 17, 17, 0.18);
+  border-radius: var(--r-sm);
+  padding: 6px 8px;
+  font-size: 12px;
+  font-family: var(--font-body);
+  background: var(--warm-white);
+}

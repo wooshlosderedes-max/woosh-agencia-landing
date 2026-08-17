@@ -1,0 +1,87 @@
+.wrapper {
+  border: var(--pill-border);
+  border-radius: var(--r-md);
+  overflow: auto;
+  background: var(--warm-white);
+  box-shadow: var(--pill-shadow);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.table th {
+  text-align: left;
+  padding: 0;
+  border-bottom: var(--pill-border);
+  background: var(--cream);
+  white-space: nowrap;
+}
+
+.headerCell {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 10px 8px 10px 14px;
+}
+
+.headerDrag {
+  cursor: grab;
+  font-weight: 800;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  color: #555;
+}
+
+.titleHeader {
+  padding: 10px 14px;
+  font-weight: 800;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  color: #555;
+}
+
+.addHeader {
+  padding: 10px 12px;
+}
+
+.table td {
+  padding: 8px 14px;
+  border-bottom: var(--pill-border);
+  font-weight: 500;
+  vertical-align: middle;
+}
+
+.table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.table tbody tr:hover td {
+  filter: brightness(0.98);
+}
+
+.titleCell {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 220px;
+}
+
+.titleLink {
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.titleLink:hover {
+  text-decoration: underline;
+}
+
+.empty {
+  padding: 48px 24px;
+  text-align: center;
+  font-weight: 700;
+}

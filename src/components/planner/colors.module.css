@@ -1,0 +1,26 @@
+/* Paleta plana compartida entre componentes del planificador — mismos tokens que la landing. */
+.bgYellow {
+  background: var(--yellow);
+}
+.bgCyan {
+  background: var(--cyan);
+}
+.bgPink {
+  background: var(--pink);
+  color: var(--warm-white);
+}
+.bgGreen {
+  background: var(--green);
+  color: var(--warm-white);
+}
+.bgOrange {
+  background: var(--orange);
+  color: var(--warm-white);
+}
+.bgBlue {
+  background: var(--blue);
+  color: var(--warm-white);
+}
+.bgCream {
+  background: var(--cream);
+}
